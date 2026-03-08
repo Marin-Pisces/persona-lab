@@ -11,7 +11,7 @@ def get_db_config():
         "password": os.getenv("DB_PASS", "root"),
         "host": os.getenv("DB_HOST", "db"),
         "port": os.getenv("DB_PORT", "3306"),
-        "database": os.getenv("DB_NAME", "init")
+        "database": os.getenv("DB_NAME", "trpg")
     }
 
 # -----------------------------------------------------

@@ -36,7 +36,7 @@ services:
       DB_PASS: pass
       DB_HOST: db
       DB_PORT: 3306
-      DB_NAME: init
+      DB_NAME: trpg
   # ---------------------------------------------
   # DB
   # ---------------------------------------------
@@ -53,4 +53,4 @@ services:
     environment:
       TZ: "Asia/Tokyo"
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: init
+      MYSQL_DATABASE: trpg
