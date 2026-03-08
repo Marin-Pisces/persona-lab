@@ -6,7 +6,7 @@ FLUSH PRIVILEGES;
 -- --------------------------------------------------------
 -- init
 -- --------------------------------------------------------
-USE init;
+USE trpg;
 
 CREATE TABLE IF NOT EXISTS init (
     id INT AUTO_INCREMENT PRIMARY KEY,
